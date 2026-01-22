@@ -9,7 +9,5 @@ void Musee::retirerOeuvre(oeuvre* oeuvre) {
 		oeuvres.end());
 }
 
-oeuvre* rechercherOeuvre(std::string nom) {
-
-}
+//oeuvre* rechercherOeuvre(std::string nom) {}
 
